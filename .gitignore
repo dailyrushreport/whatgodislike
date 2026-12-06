@@ -1,0 +1,5 @@
+# Generated newsletter previews (send_newsletter.py and sent.json are tracked)
+newsletter/out-*.html
+newsletter/preview-*.png
+__pycache__/
+*.pyc
