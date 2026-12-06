@@ -65,6 +65,10 @@ footer.site{border-top:1px solid var(--line);margin-top:3rem;padding:1.6rem 0 2.
 footer.site p{margin:.3em 0}
 footer.site a{color:var(--gold2)}
 .src{margin:1.4rem 0}.src h3{margin-bottom:.2em}.src ul{margin:.3rem 0 0;padding-left:1.2rem;font-size:.95rem}
+.subscribe{margin:2rem 0 2.4rem;padding:1.8rem 1.4rem 1.6rem;background:rgba(24,40,76,.72);border:1px solid var(--line);border-radius:3px;text-align:center}
+.subscribe h2{margin:.15em 0 .5em}
+.subscribe>p{max-width:28rem;margin:0 auto 1.1em}
+.subscribe noscript p{margin:1rem 0 0}
 @media(min-width:40rem){
  body{font-size:19px}
  .grid{grid-template-columns:1fr 1fr}

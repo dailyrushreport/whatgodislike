@@ -22,6 +22,21 @@ NKJV = ("Scripture taken from the New King James Version®. Copyright © 1982 by
         "Used by permission. All rights reserved.")
 e = html.escape
 
+KIT_EMBED = '<script async data-uid="281d86413c" src="https://what-god-is-like.kit.com/281d86413c/index.js"></script>'
+KIT_FORM = "https://what-god-is-like.kit.com/281d86413c"
+
+
+def subscribe_block(with_id=False):
+    sid = ' id="subscribe"' if with_id else ""
+    return f"""<section class="subscribe"{sid}>
+<div class="eyebrow">newsletter</div>
+<h2>Get the daily devotional</h2>
+<p>A short reflection in your inbox each morning, pointing to God as He really is.</p>
+{KIT_EMBED}
+<noscript><p><a href="{KIT_FORM}">Subscribe to the daily devotional</a></p></noscript>
+</section>
+"""
+
 
 def slugify(title: str) -> str:
     s = title.lower().replace("’ll", " will").replace("'ll", " will").replace("’", "").replace("'", "")
@@ -93,6 +108,7 @@ def shell(inner, active=""):
 {a('/devotionals/', 'Devotionals', 'dev')}
 {a('/about/', 'About', 'about')}
 {a('/further-reading/', 'Further reading', 'read')}
+<a href="/#subscribe">Subscribe</a>
 <a href="{X_URL}" rel="me noopener">@{HANDLE}</a>
 </nav></div></header>
 <main id="main">
@@ -100,7 +116,7 @@ def shell(inner, active=""):
 </main>
 <footer class="site"><div class="wrap">
 <p>A quiet daily invitation to look at God as He really is.</p>
-<p><a href="{X_URL}" rel="me noopener">Follow @{HANDLE} on X</a> · <a href="/feed.xml">RSS</a> · <a href="/devotionals/">Archive</a></p>
+<p><a href="{X_URL}" rel="me noopener">Follow @{HANDLE} on X</a> · <a href="/#subscribe">Subscribe</a> · <a href="/feed.xml">RSS</a> · <a href="/devotionals/">Archive</a></p>
 <p>{e(NKJV)}</p>
 </div></footer>
 </body>
@@ -148,6 +164,7 @@ def home(posts):
 
 <div class="verse">“He who has seen Me has seen the Father.”<cite>John 14:9, NKJV</cite></div>
 
+{subscribe_block(with_id=True)}
 <h2>What we keep coming back to</h2>
 <div class="grid">
 <div class="panel"><h3>God is love</h3><p>He is good, free, and truthful, and His love is not a reward for the worthy. It is who He is, before we ever respond.</p></div>
@@ -200,6 +217,7 @@ def about():
 <h2>A note on who we are</h2>
 <p>There is no personality here to follow. The account and this site are intentionally anonymous, because the point is not a person, a church, or a brand. The point is God.</p>
 <p><a class="btn primary" href="/devotionals/">Read the reflections</a></p>
+{subscribe_block()}
 </div>"""
     return head("About", "Why What God Is Like exists: a quiet daily invitation to see God as He really is, as shown in Jesus. Love, goodness, freedom, and truth.", "/about/") + shell(inner, "about")
 
@@ -253,6 +271,7 @@ def post_page(posts, i):
 <div class="src panel"><h3>Go deeper</h3>
 <p style="margin:0">Further reading: <a href="{e(f['url'])}" rel="noopener">{e(f['title'])}</a>{(' by ' + e(f['author'])) if f.get('author') else ''}.</p></div>
 <p class="note" style="margin-top:1.2rem">Originally posted on X: <a href="{xpost}" rel="noopener">view the post</a>.</p>
+{subscribe_block()}
 {nav}
 </article>"""
     return head(p["title"], p["excerpt"], p["url"], image="/" + p["card"], kind="article",
