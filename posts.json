@@ -318,5 +318,25 @@
   },
   "card": "assets/cards/2026-12-10.png",
   "created_at": "2026-12-10T13:27:57Z"
+ },
+ {
+  "date": "2026-12-11",
+  "title": "The Whole Book Is About Jesus",
+  "post_id": "2131398354198511862",
+  "reply_id": null,
+  "text": "God doesn't hide in the hard parts of the Bible. From Genesis to Revelation, every page points to Jesus, and through Him we see what God is really like: patient truth and self-giving love, answering every lie told about Him. Read it all with eyes on Jesus. #Bible",
+  "refs": [
+   "Revelation 1:1",
+   "Luke 24:27"
+  ],
+  "verse_quote": "And beginning at Moses and all the Prophets, He expounded to them in all the Scriptures the things concerning Himself.",
+  "verse_ref": "Luke 24:27",
+  "further": {
+   "title": "Conversations About God, Session 1: The Conflict in God’s Family",
+   "author": "Graham Maxwell",
+   "url": "https://speakingwellofgod.org/series/conversations-about-god/the-conflict-in-gods-family/"
+  },
+  "card": "assets/cards/2026-12-11.png",
+  "created_at": "2026-12-11T14:39:01Z"
  }
 ]
