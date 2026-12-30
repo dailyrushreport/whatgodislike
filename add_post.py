@@ -62,7 +62,7 @@ def main():
 
     entry = dict(date=n.date, title=n.title.strip(), post_id=n.post_id, reply_id=n.reply_id, text=text,
                  refs=[r.strip() for r in n.refs.split(";") if r.strip()],
-                 verse_quote=n.verse_quote.strip(), verse_ref=n.verse_ref.strip(),
+                 verse_quote=n.verse_quote.strip(), verse_ref=re.sub(r",?\s*NKJV\s*$", "", n.verse_ref.strip()).strip(),
                  further=dict(title=n.further_title, author=n.further_author, url=n.further_url),
                  card=f"assets/cards/{n.date}.png", created_at=n.created_at)
     pj = ROOT / "posts.json"
