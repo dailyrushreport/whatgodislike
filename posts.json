@@ -738,5 +738,25 @@
   },
   "card": "assets/cards/2026-12-31.png",
   "created_at": "2026-12-31T18:17:37Z"
+ },
+ {
+  "date": "2027-01-01",
+  "title": "One Story, One Hero",
+  "post_id": "2138990492977389614",
+  "reply_id": "2138990904983646454",
+  "text": "Happy New Year! God keeps His promises. He told Abraham that through his family every family on earth would be blessed, and the New Testament opens by calling Jesus “the Son of Abraham.” The whole Bible is one story, and it leads to Jesus. That is what God is like. 🙏🏻",
+  "refs": [
+   "Genesis 12:3",
+   "Luke 24:27"
+  ],
+  "verse_quote": "And in you all the families of the earth shall be blessed.",
+  "verse_ref": "Genesis 12:3",
+  "further": {
+   "title": "Light Bearers: Messiah, Session 03 — “Son of Abraham”",
+   "author": "David Asscherick",
+   "url": "https://lightbearers.org/messiah/"
+  },
+  "card": "assets/cards/2027-01-01.png",
+  "created_at": "2027-01-01T13:27:28Z"
  }
 ]
